@@ -1,0 +1,11 @@
+name: Banery
+version: 1.0.0
+main: pl.banery.Banery
+api-version: '1.21'
+commands:
+  baner:
+    description: Banery 3D
+    permission: banery.admin
+permissions:
+  banery.admin:
+    default: op
